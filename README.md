@@ -160,9 +160,9 @@ Safety thresholds and removal behavior:
 
 | Variable | Description | Default |
 | -------- | ----------- | ------- |
-| `$createThreshold` | Maximum number of NEW products to create in one run (safety limit) | `10` |
-| `$updateThreshold` | Maximum number of EXISTING products to update in one run | `10` |
-| `$removeThreshold` | Maximum number of products to disable/remove in one run | `10` |
+| `$createThreshold` | Safety limit: the run is blocked when the number of NEW products to create reaches this value (e.g. 10 blocks 10 or more) | `10` |
+| `$updateThreshold` | Safety limit: the run is blocked when the number of EXISTING products to update reaches this value | `10` |
+| `$removeThreshold` | Safety limit: the run is blocked when the number of products to disable/remove reaches this value | `10` |
 | `$removeProductBehavior` | What happens when a product no longer exists: `"None"`, `"Disable"`, or `"Remove"` | `"Remove"` |
 | `$removeResourceOwnerGroupWithProduct` | Remove resource owner group when product is removed | `$true` |
 
