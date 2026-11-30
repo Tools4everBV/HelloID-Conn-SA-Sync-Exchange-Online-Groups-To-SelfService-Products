@@ -1,7 +1,7 @@
 #####################################################
 # HelloID-Conn-SA-Sync-Exchange-Online-Groups-To-SelfService-Products
 #
-# Version: 3.0.3
+# Version: 3.0.4
 #####################################################
 $VerbosePreference = "SilentlyContinue"
 $informationPreference = "Continue"
@@ -42,18 +42,18 @@ $testRunMaxDeletes = 1 # Maximum products to DELETE in test run (0 = no deletes)
 ######################################################################################
 # Product Lifecycle - Safety thresholds and removal behavior
 ######################################################################################
-# Create Threshold - Maximum number of NEW products to create in one run
+# Create Threshold - Number of NEW products at which the run is blocked (blocked when count >= threshold)
 # This is a safety limit to prevent accidental mass creation
 # Set to $null for unlimited (not recommended)
 $createThreshold = 10
 
-# Update Threshold - Maximum number of EXISTING products to update in one run
+# Update Threshold - Number of EXISTING products to update at which the run is blocked (blocked when count >= threshold)
 # This is a safety limit to prevent accidental mass updates
 # Set to $null for unlimited (not recommended)
 # Note: Only applies when property updates, action updates, or access group updates are enabled
 $updateThreshold = 10
 
-# Remove Threshold - Maximum number of products to disable/remove in one run
+# Remove Threshold - Number of products to disable/remove at which the run is blocked (blocked when count >= threshold)
 # This is a critical safety limit to prevent accidental mass deletion/disabling
 # Set to $null for unlimited (NOT RECOMMENDED - very dangerous)
 $removeThreshold = 10
